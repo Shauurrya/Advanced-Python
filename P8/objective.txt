@@ -1,0 +1,230 @@
+P1: Demonstrate Object-Oriented Programming concepts
+Design a system for your chosen domain that demonstrates the following OOP concepts:
+
+Requirements
+1.Class and Object
+Create at least one base class and instantiate multiple objects.
+Include suitable attributes and methods.
+2. Inheritance
+Create at least two derived classes that inherit from a common parent class.
+3. Abstract Class and Abstract Method
+Define an abstract class with at least one abstract method.
+Implement the abstract method differently in each derived class.
+4. Polymorphism
+Store objects of different derived classes in a collection (list/array).
+Invoke the same method on all objects and demonstrate different behaviors.
+5. Program Demonstration
+Create at least three objects.
+Display outputs showing inheritance and polymorphic behavior.
+
+
+
+P2: Implement Regular Expression–based validation for Login / Registration forms 
+Design and develop a Login and Registration System for a real-world application domain of your choice (e.g., Hospital Management System, Banking System, Library Management System, Student Management System, E-Commerce System, Hotel Booking System, Employee Management System, etc.).
+
+The system must validate all user inputs using Python's Regular Expressions (re module) and handle invalid inputs using Exception Handling mechanisms.
+
+Objectives
+
+The application should:
+Accept user information through Login and Registration forms.
+Validate user inputs using Regular Expressions.
+Handle all possible input errors gracefully using Exception Handling.
+Demonstrate the use of all major Regular Expression functions available in Python. (search(), match(), fullmatch(), findall(), split(), compile(), sub())
+Display meaningful error messages to users.
+
+
+P3. Design a basic GUI application using PyQt to accept user input and display validated results using dialog boxes or widgets.
+Design and develop a GUI-based application using PyQt for a domain of your choice. The application should allow users to enter data, validate the input, process the information, and display the validated results using appropriate widgets and dialogue boxes.
+
+Your application must satisfy the following requirements:
+
+Design a user-friendly graphical interface using a minimum of four (4) different layout managers.
+Use a minimum of five (5) different PyQt widgets to collect, display, and manage user input.
+Implement appropriate input validation to ensure that only valid data is accepted.
+Use signals and slots to handle user interactions, with at least five (5) signal-slot connections.
+Implement a minimum of three (3) event handling methods (such as keyboard, mouse, window, or focus events) that perform meaningful actions within the application.
+Display appropriate success, warning, and error messages using dialog boxes or suitable GUI widgets.
+Provide options to submit, clear/reset, and exit the application, with appropriate confirmation where necessary.
+
+
+
+P4. Fetch data from a public API, process JSON response, and display meaningful information.
+Use appropriate dictionary functions to process Json file. Make an efficient and meaningful program
+
+
+P5: Domain based Data Exchange using JSON, HTTP Methods, Status Codes, Error Handling- 
+Your application should:
+
+Select a domain of your choice (e.g., Hospital Management, Student Management, Library Management, Inventory Management, Banking, Agriculture, Tourism, etc.).
+Create a JSON dataset containing at least 10 records relevant to the selected domain.
+Develop a simple Web API using Flask (or any suitable Python framework) to provide access to the JSON data through appropriate URL endpoints.
+Implement and demonstrate the following HTTP methods:
+GET – Retrieve one or more records.
+POST – Add a new record.
+PUT – Update an existing record.
+DELETE – Remove a record.
+Write a Python client program using the requests library to consume the developed Web API.
+Exchange data between the client and server in JSON format.
+Parse the JSON response and display the retrieved information in a user-friendly format.
+Implement basic error handling to handle invalid URLs, unavailable resources, invalid requests, connection failures, and appropriate HTTP status codes.
+
+
+P6: Building and Deploying Streamlit application 
+Develop and deploy an interactive Streamlit web application for a domain of your choice. The application should demonstrate the use of Streamlit widgets, data visualization, user interaction, and deployment.
+
+Students must submit:
+Python source code (app.py)
+ requirements.txt
+GitHub Repository Link
+Streamlit Cloud App URL
+Sample dataset used (if used)
+Screenshots of the application (Home page and output pages)
+
+
+Program 7: Domain-Based File Management Application
+Develop a Python-based application for a domain of your chosen domain.
+The application should maintain records using text file handling and provide an interactive interface
+using Streamlit or PyQt.
+Requirements
+Your application must satisfy the following requirements:
+1. Select a Domain
+o Choose any real-world application domain.
+o Identify the record details (minimum six fields) relevant to the selected domain.
+2. File Handling
+Implement separate user-defined functions to perform the following operations:
+o Create a file and store records.
+o Read and display all records.
+o Append new records.
+o Search for a record using a suitable key.
+o Update an existing record.
+o Delete a record.
+o Create a backup copy of the data file.
+3. File Opening Modes
+Demonstrate the use of appropriate file opening modes such as:
+o w
+o r
+o a
+o r+
+o w+
+4. File Handling Methods
+Use suitable file handling methods wherever applicable, such as:
+o read()
+o readline()
+o readlines()
+o write()
+o writelines()
+o seek()
+o tell()
+
+o close()
+5. Input Validation
+Validate user inputs using Regular Expressions wherever applicable (e.g., ID, email address,
+phone number, date, password, product code, vehicle number, etc.).
+6. Graphical User Interface
+Develop the application using either Streamlit or PyQt with an appropriate user interface for
+data entry, search, update, and display.
+7. Programming Requirements
+o Use user-defined functions.
+o Implement appropriate exception handling.
+o Display meaningful success and error messages.
+o Organize the program using modular programming practices.
+
+Deliverables
+ Python source code.
+ Data file(s).
+ GUI interface (Streamlit/PyQt).
+ A brief description (100–150 words) explaining:
+o the chosen domain,
+o the file structure,
+o the validation rules implemented.
+
+
+
+
+P8
+
+Pandas Lab Exercise – Web Server Log Analysis
+Part A: Load and Display the Dataset
+1. Import the Pandas library.
+2. Load the web_server_log_100_records.csv file into a DataFrame.
+3. Display the first 10 records.
+4. Display the last 10 records.
+
+Part B: Perform Functions to View Data
+Perform the following operations:
+1. Display the shape of the dataset.
+2. Display the column names.
+3. Display the data types of all columns.
+4. Display general information about the dataset using info().
+5. Display descriptive statistics using describe().
+6. Display the first 5 rows.
+7. Display the last 5 rows.
+8. Display a random sample of 8 records.
+9. Count the number of missing values in each column.
+10. Display the number of unique values in each column.
+11. Display all unique browser names.
+12. Display the frequency of each HTTP status code.
+
+Part C: Apply Indexing Operations
+Perform the following indexing operations using [], .loc[], and .iloc[].
+Question 1
+Display only the Browser column.
+Question 2
+Display the IP_Address and Status_Code columns.
+Question 3
+Display the first 10 rows using slicing.
+Question 4
+
+Display rows 20 to 30 using .iloc[].
+Question 5
+Display rows 5 to 15 and only the Method, URL, and Status_Code columns using .iloc[].
+Question 6
+Display the record with index 25 using .loc[].
+Question 7
+Display records from index 40 to 50 using .loc[].
+Question 8
+Display all records where the Browser is Chrome.
+Question 9
+Display all records where the Status_Code is 404.
+Question 10
+Display all records where the Method is POST.
+Question 11
+Display all records where the Response_Time_ms is greater than 500 ms.
+Question 12
+Display only the URL and Response_Time_ms columns for records where the Status_Code is 200.
+Question 13
+Display records where the Browser is Firefox and the Method is GET.
+Question 14
+Display records where the Status_Code is either 404 or 500.
+Question 15
+Display the last 15 records using indexing.
+Question 16
+Display every 5th record from the dataset.
+Question 17
+Display the first 20 records and only the IP_Address, Method, and Browser columns.
+Question 18
+Display all records where the URL contains the word &quot;products&quot;.
+Question 19
+Display the rows with index numbers 5, 15, 25, 35, and 45.
+
+Question 20
+Set the IP_Address column as the index and display all records corresponding to a particular IP
+address.
+
+
+
+P9: Perform tasks using Numpy
+Create a CSV file based on a domain of your choice and perform NumPy operations for additional practice. 
+Create meaningful tasks and solutions for your chosen domain, covering the following topics:
+Computation with NumPy
+Aggregations
+Computation on Arrays
+Comparisons, Masks, and Boolean Arrays
+Fancy Indexing
+Sorting Arrays
+Data Visualization: Different Types of Plots
+
+
+
+

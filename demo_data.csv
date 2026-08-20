@@ -1,0 +1,16 @@
+Student_ID,Student_Name,Class,Mathematics,Science,English,Computer_Science,Attendance_Pct,Total_Score,Average_Pct,Status,Grade
+STD101,Aarav Sharma,Class 10,95,98,92,99,98%,384,96.0%,Passed,A+
+STD102,Ananya Patel,Class 10,88,91,85,94,95%,358,89.5%,Passed,A
+STD103,Rohan Verma,Class 10,42,38,55,48,72%,183,45.8%,Failed,F
+STD104,Diya Gupta,Class 10,99,100,96,98,99%,393,98.3%,Passed,A+
+STD105,Kabir Mehta,Class 10,25,18,32,28,45%,103,25.8%,Failed,F
+STD106,Ishaan Singh,Class 10,78,82,75,80,88%,315,78.8%,Passed,B
+STD107,Meera Reddy,Class 10,34,40,42,39,60%,155,38.8%,Failed,F
+STD108,Siddharth Joshi,Class 10,91,89,94,96,96%,370,92.5%,Passed,A+
+STD109,Tanvi Rao,Class 10,62,58,65,70,82%,255,63.8%,Passed,C
+STD110,Vivaan Nair,Class 10,15,22,30,18,38%,85,21.3%,Failed,F
+STD111,Priya Iyer,Class 12,98,96,95,100,99%,389,97.3%,Passed,A+
+STD112,Aditya Roy,Class 12,50,45,52,48,70%,195,48.8%,Conditional Pass,D
+STD113,Sanya Kapoor,Class 12,85,88,90,92,94%,355,88.8%,Passed,A
+STD114,Arjun Bhat,Class 12,28,32,35,40,52%,135,33.8%,Failed,F
+STD115,Kavya Deshmukh,Class 12,72,75,70,78,85%,295,73.8%,Passed,B
